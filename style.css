@@ -1,0 +1,26 @@
+p{
+    font-size: 25px;
+    text-align: center;
+    color: blueviolet;
+    background-color: aliceblue;
+}
+
+body{
+    background-color: bisque;
+}
+
+h1{
+    text-align: center;
+    font-size: 50px;
+    background-color: aqua;
+
+}
+
+img{
+    width: 20%;
+    border: 10px solid black;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 10%;
+}
